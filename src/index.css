@@ -1,0 +1,70 @@
+.app {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #222;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #111;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.episode-list {
+  list-style: none;
+  padding: 0;
+}
+
+.episode-list li {
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.episode-list li:hover {
+  background: #f5f5f5;
+}
+
+.episode-list li.selected {
+  background: #333;
+  color: #fff;
+}
+
+.watch-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.watch-btn:hover {
+  background: #0056b3;
+}
+
+.details {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details.empty {
+  color: #666;
+  font-style: italic;
+}
